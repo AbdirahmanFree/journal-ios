@@ -48,6 +48,11 @@ The following capabilities are envisioned for future development but are outside
 - Automated schedule recommendations.
 - Home screen widgets.
 - Laptop and Desktop intergrations
+- Retrieval-Augmented Generation (RAG) for personalized contextual memory and historical insights.
+- Statistical analysis of behavioural patterns and productivity trends.
+- Context-aware recommendations grounded in personal historical data.
+- Intelligent Speech Transctiption and Audio Recording
+
 
 ## 6. Technology Stack 🦾 
 
@@ -59,8 +64,6 @@ The following capabilities are envisioned for future development but are outside
 | Xcode                    | Development environment             |
 | Firebase                 | Authentication and data persistence |
 | Google Calendar API      | Calendar integration                |
-| Apple Speech Framework   | Speech transcription                |
-| AVFoundation             | Audio recording                     |
 | UserNotifications        | Local notifications                 |
 | Swift Testing and XCTest | Automated testing                   |
 | GitHub Actions           | Continuous integration              |
